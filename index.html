@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كريستال جهاد — أدوات منزلية</title>
+<meta name="description" content="متجر كريستال جهاد لأدوات المنزل، والمنتجات والصور اللي جواه أمثلة توضيحية للشكل، والأسعار بتتحدد من المعرض.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="كريستال جهاد">
+<meta property="og:title" content="كريستال جهاد — أدوات منزلية">
+<meta property="og:description" content="متجر كريستال جهاد لأدوات المنزل، والمنتجات والصور اللي جواه أمثلة توضيحية للشكل، والأسعار بتتحدد من المعرض.">
+<meta property="og:locale" content="ar_EG">
+<meta name="theme-color" content="#f4efec">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="page">
+
+    <header class="head">
+        <h1>كريستال جهاد</h1>
+        <p class="fact">معرض أدوات منزلية</p>
+        <p class="intro">متجر كريستال جهاد لأدوات المنزل، والمنتجات والصور اللي جواه أمثلة توضيحية للشكل، والأسعار بتتحدد من المعرض.</p>
+    </header>
+
+    <div class="callout" role="note">
+        <strong>منتجات وصور أمثلة</strong>
+        <p>المنتجات والصور اللي تحت أمثلة توضيحية، مش منتجات المعرض ولا أسعاره.</p>
+    </div>
+
+    <section class="group" aria-labelledby="sections-title">
+        <h2 id="sections-title">الأقسام</h2>
+        <div class="chips" id="chips" role="group" aria-label="القسم"></div>
+        <p class="count" id="count" aria-live="polite"></p>
+    </section>
+
+    <section class="group" aria-labelledby="products-title">
+        <h2 id="products-title">المنتجات</h2>
+        <div class="grid" id="grid"></div>
+        <p class="hint">دوس على أي منتج تشوف تفاصيله.</p>
+    </section>
+
+    <section class="group" aria-labelledby="order-title">
+        <h2 id="order-title">الطلب</h2>
+        <p>الطلب على واتساب المعرض. ابعتلنا اسم المنتج اللي عاجبك، وهنرد عليك بالمتاح والسعر.</p>
+    </section>
+
+    <section class="group" aria-labelledby="about-title">
+        <h2 id="about-title">عن المعرض</h2>
+        <dl class="facts">
+            <div><dt>الاسم</dt><dd>كريستال جهاد</dd></div>
+            <div><dt>النشاط</dt><dd>معرض أدوات منزلية</dd></div>
+        </dl>
+        <p>بنعرض هنا منتجات المعرض بصورها وتفاصيلها.</p>
+    </section>
+
+    <p class="closing">آخر تحديث 29 ديسمبر 2026.</p>
+
+</main>
+
+<dialog id="dialog" aria-labelledby="d-title">
+    <div class="dialog-inner">
+        <button class="close" id="d-close" type="button" aria-label="إغلاق">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                <path d="M2 2l12 12M14 2L2 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+        </button>
+        <div class="d-photo" id="d-photo"></div>
+        <h2 class="d-title" id="d-title"></h2>
+        <p class="d-meta" id="d-meta"></p>
+        <p class="d-note" id="d-note"></p>
+        <dl class="details" id="d-details"></dl>
+    </div>
+</dialog>
+
+<noscript>
+    <p class="closing">تشغيل الصفحة محتاج تفعيل الجافاسكريبت في المتصفح.</p>
+</noscript>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
