@@ -213,9 +213,8 @@
             img.alt = product.alt || product.title;
             img.loading = 'lazy';
             img.onerror = function () {
-                if (img.dataset.fallback) return;
-                img.dataset.fallback = '1';
-                img.src = 'https://crystal-jahad.github.io/cookware-set.jpg';
+                img.remove();
+                frame.appendChild(el('span', 'photo-missing', 'صورة قريبًا'));
             };
             frame.appendChild(img);
 
@@ -241,6 +240,10 @@
         var img = document.createElement('img');
         img.src = product.photo;
         img.alt = product.alt || product.title;
+        img.onerror = function () {
+            img.remove();
+            photo.appendChild(el('span', 'photo-missing', 'صورة قريبًا'));
+        };
         photo.appendChild(img);
         photo.appendChild(el('span', 'num', String(product.number)));
         if (product.badge) photo.appendChild(el('span', 'badge', product.badge));
