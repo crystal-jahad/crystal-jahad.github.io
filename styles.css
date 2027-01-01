@@ -373,3 +373,66 @@ dialog::backdrop { background: rgba(37, 31, 33, .45); }
     font-size: 13px;
     line-height: 20px;
 }
+
+/* تواصل واتساب */
+.wa-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 48px;
+    margin: 16px 0 0;
+    padding: 10px 20px;
+    background: #0e7a4f;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.wa-btn:hover { background: #0b6b45; }
+
+.wa-btn .wa-icon {
+    width: 22px;
+    height: 22px;
+    flex: none;
+}
+
+.wa-num {
+    margin: 12px 0 0;
+    color: var(--ink2);
+}
+
+.wa-num span {
+    font-weight: 600;
+    color: var(--ink);
+    unicode-bidi: isolate;
+}
+
+.wa-fab {
+    position: fixed;
+    inset-block-end: calc(16px + env(safe-area-inset-bottom, 0px));
+    inset-inline-end: 16px;
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #0e7a4f;
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(37, 31, 33, .22);
+    z-index: 10;
+}
+
+.wa-fab:hover { background: #0b6b45; }
+
+.wa-fab .wa-icon {
+    width: 30px;
+    height: 30px;
+}
+
+/* مساحة تحت الصفحة عشان الزرار العايم ما يغطيش آخر سطر */
+.page { padding-block-end: 96px; }
+
+@media (min-width: 768px) {
+    .page { padding-block-end: 110px; }
+}
